@@ -1,0 +1,191 @@
+header {
+    padding: 64px 36px 52px 36px;
+}
+
+.section1 {
+    img {
+        width: 100%;
+    }
+
+    .banner-mobile {
+        display: none;
+    }
+}
+
+.section2 {
+    padding: 60px 36px;
+
+    h1 {
+        text-align: center;
+        color: $primary-green;
+        font-size: 30px;
+        font-weight: 400;
+        position: relative;
+        margin-bottom: 16px;
+
+        &::after {
+            content: "";
+            display: block;
+            width: 72px;
+            height: 2px;
+            background-color: $primary-green;
+            margin: 12px auto 0;
+        }
+    }
+
+    .career-button {
+        width: 100%;
+        text-align: center;
+        margin: 20px auto;
+
+        a {
+            text-decoration: none;
+            font-size: 24px;
+            color: white;
+            padding: 8px 24px;
+            border: none;
+            background: $orange;
+        }
+    }
+
+    .citizens-adv {
+        display: flex;
+        flex-direction: column;
+        gap: 80px;
+
+        .row {
+            display: flex;
+            flex-direction: row;
+            gap: 40px;
+            align-items: center;
+            justify-content: center;
+
+            .col {
+                flex: 1;
+
+                h2 {
+                    font-size: 24px;
+                    font-weight: 400;
+                    color: $primary-green;
+                }
+            }
+
+            .mid-line {
+                width: 1px;
+                height: 150px;
+                background-color: $text-color1;
+            }
+        }
+        .row-mid-line {
+            display: none;
+            height: 1px;
+            width: 100%;
+            background-color: $text-color1;
+        }
+        .row-1 {
+            .learn-more {
+                display: flex;
+                align-items: center;
+                gap: 10px;
+
+                a {
+                    color: $light-green;
+                }
+            }
+        }
+
+    }
+
+    .home-loan {
+        padding: 54px 0;
+
+        h2 {
+            padding: 5px;
+            font-size: 24px;
+            font-weight: 400;
+            background-color: $primary-green;
+            color: white;
+            text-align: center;
+        }
+
+        p {
+            padding: 20px 56px;
+            background-color: #ebf7f5;
+            color: $text-color1;
+        }
+    }
+
+
+    .testimonial {
+        padding: 0 80px;
+        display: grid;
+        grid-template-columns: 1fr 1.8fr 1fr;
+        gap: 160px;
+        text-align: center;
+
+        .testimonial-1,
+        .testimonial-2,
+        .testimonial-3 {
+            .user {
+                margin: auto;
+            }
+
+            .test-content {
+                position: relative;
+
+                img {
+                    position: absolute;
+                    top: 0;
+                    left: 0;
+                }
+
+                p {
+                    color: $text-color;
+                    font-style: italic;
+                    line-height: 1.9;
+                    margin-top: 10px;
+                    margin-bottom: 15px;
+                }
+            }
+
+            span {
+                color: $primary-green;
+            }
+        }
+    }
+}
+
+footer {
+    padding: 40px 36px;
+    margin-top: 40px;
+    border-top: 1px solid $primary-green;
+    display: flex;
+    flex-direction: column;
+    gap: 27px;
+
+    p,
+    a {
+        font-size: 11px;
+        color: $text-color;
+        line-height: 1.6;
+    }
+
+    a {
+        text-decoration: underline;
+    }
+
+    .links {
+        line-height: 1;
+
+        a {
+            text-decoration: none;
+            color: #000000;
+            font-size: 12px;
+
+            &:first-child {
+                padding-right: 6px;
+                border-right: 1px solid #000;
+            }
+        }
+    }
+}
